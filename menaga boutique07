@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menaga's Boutique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <img src="D:menaga\html ex\download.jpg" alt menaga's boutique" style="margin-top:50px;"></img>
+    <style>
+        body {
+            margin: 0;
+            font-family: times new roman, sans-serif;
+            background-color: #F5273C;
+        }
+
+        header {
+            background-color: #2F3BC2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color:#2F3BC2 ;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: red;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f9c74f;
+        }
+
+        section {
+            padding: 40px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: #pink;
+        }
+
+        .services, .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background-color: #f1f1f1;
+            padding: 20px;
+            border-radius: 5px;
+            width: 250px;
+        }
+
+        footer {
+            background-color: dark blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            background-color: #2c2c2c;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Menaga's boutique</h1>
+    <p>Perfect size | Premium Fabrics | Trusted Tailoring</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#products">Cloths</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>
+        Welcome to Menaga's boutique .  
+        We provide high-quality tailoring services and premium fabrics for all occasions.
+    </p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        We have years of experience in professional tailoring.<br>
+        Customer satisfaction and perfect fitting are our top priorities.<br>
+        and also we delivered the orders on time with our love so place orders more and be happy.<br>
+        stay tuned with us for off% days.<br>
+        thank you and keep suport us for our small bussiness.<br>
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Tailoring Services</h2>
+    <div class="services">
+        <div class="box">kids dresses</div>
+        <div class="box">Women's Dresses</div>
+        <div class="box">Alterations</div>
+        <div class="box">Uniform Stitching</div>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Cloth Collection</h2>
+    <div class="products">
+        <div class="box">Cotton Fabrics</div>
+        <div class="box">Silk Fabrics</div>
+        <div class="box">Wool Fabrics</div>
+        <div class="box">Designer Cloths</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us for Orders</h2>
+    <p>Visit our shop or send us a message</p>
+
+    <form>
+        <input type="text" placeholder="your name and address">
+        <input type="email" placeholder="email id ">
+        <textarea rows="4" placeholder="you'r orders name with the product code "></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<marquee diirection="right" scrollamount="5">
+<h2>THANK YOU FOR VISIT OUR WEBSITE</h2>
+<h5>by Menaga's Boutique</marquee>
+<footer>
+    <p>© 2026 Menaga's boutique | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
